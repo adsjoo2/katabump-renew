@@ -617,7 +617,7 @@ def main():
     sb_kwargs = {"uc": True, "headless": False}
 
     if IS_PROXY:
-        print(f"🔗 挂载代理: {proxy_str}")
+        print(f"🔗 挂载 Xray 代理: {proxy_str}")
         sb_kwargs["proxy"] = proxy_str
     else:
         print("🌐 未使用代理，直连访问")
